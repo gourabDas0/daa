@@ -7,7 +7,7 @@ import com.github.simpl1fy.sort.MergeSort;
 import com.github.simpl1fy.sort.QuickSort;
 import com.github.simpl1fy.sort.SortAlgorithm;
 import com.github.simpl1fy.util.DeviceSpecs;
-import org.jfree.chart.JFreeChart;
+import org.jfree.chart.JFreeChart; 
 
 public class App {
     // ---- EDIT THESE FOR YOUR LAB ----
